@@ -1,0 +1,22 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Cached market data
+Data/*_prices.csv
+Data/fundamentals.csv
+data/*_prices.csv
+data/fundamentals.csv
+
+# Generated outputs
+outputs/*
+!outputs/.gitkeep
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
